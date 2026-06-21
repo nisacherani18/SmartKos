@@ -23,7 +23,8 @@
       "permissions": [
         "android.permission.RECORD_AUDIO",
         "android.permission.CAMERA"
-      ]
+      ],
+      "package": "com.nisacheranisutansi.SmartKos"
     },
     "web": {
       "output": "static",
